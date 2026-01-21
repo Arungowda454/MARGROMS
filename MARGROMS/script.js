@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section');
 
-    // Intersection Observer for scroll animations
+    
     const observerOptions = {
         threshold: 0.2
     };
@@ -20,6 +20,6 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(section);
     });
 
-    // Advanced Console Greeting
+  
     console.log("%c MARGROMS Portfolio Loaded Successfully! ", "color: #3b82f6; font-weight: bold; font-size: 1.2rem;");
 });
