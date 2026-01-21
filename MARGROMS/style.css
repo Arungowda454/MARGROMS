@@ -1,4 +1,4 @@
-/* General Reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -22,7 +22,6 @@ body {
     padding: 40px 0;
 }
 
-/* Base Section Styling */
 section {
     margin-bottom: 30px;
     padding: 40px;
@@ -33,25 +32,23 @@ section {
     transform: translateY(30px);
 }
 
-/* Section 1: Profile - Blue Theme */
 #profile {
     background: linear-gradient(135deg, #1e40af, #3b82f6);
     color: #e0f2fe;
 }
 
-/* Section 2: Bio - Emerald Theme */
 #bio {
     background: linear-gradient(135deg, #065f46, #10b981);
     color: #ecfdf5;
 }
 
-/* Section 3: Skills - Amber Theme */
+
 #skills {
     background: linear-gradient(135deg, #92400e, #f59e0b);
     color: #fffbeb;
 }
 
-/* Advanced Hover Effects */
+
 section:hover {
     transform: scale(1.03) translateY(-5px);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
@@ -68,7 +65,7 @@ section:hover {
     border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-/* Skills List Layout */
+
 ul {
     list-style: none;
     display: flex;
@@ -90,7 +87,7 @@ li:hover {
     background: rgba(0, 0, 0, 0.4);
 }
 
-/* Reveal Class for JS */
+
 .reveal {
     opacity: 1;
     transform: translateY(0);
